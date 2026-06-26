@@ -1,0 +1,102 @@
+[package]
+title = "Bottle Cap Stage1 GUI"
+version = "0.1.0"
+description = "Slim Isaac Sim GUI experience for viewing the LinkerHand bottle-cap stage-1 scene."
+
+[dependencies]
+"isaacsim.simulation_app" = {}
+"isaacsim.core.api" = {}
+"isaacsim.core.utils" = {}
+"isaacsim.core.simulation_manager" = {}
+"isaacsim.asset.importer.urdf" = {}
+"isaacsim.gui.components" = {}
+"isaacsim.storage.native" = {}
+"omni.kit.loop-isaac" = {}
+"omni.usd" = {}
+"omni.kit.commands" = {}
+"omni.hydra.engine.stats" = {}
+"omni.hydra.pxr" = {}
+"omni.kit.mainwindow" = {}
+"omni.kit.manipulator.camera" = {}
+"omni.kit.manipulator.prim" = {}
+"omni.kit.manipulator.selection" = {}
+"omni.kit.material.library" = {}
+"omni.kit.menu.common" = { order = 1000 }
+"omni.kit.menu.create" = {}
+"omni.kit.menu.stage" = {}
+"omni.kit.menu.utils" = {}
+"omni.kit.primitive.mesh" = {}
+"omni.kit.property.bundle" = {}
+"omni.kit.raycast.query" = {}
+"omni.kit.stage_template.core" = {}
+"omni.kit.viewport.legacy_gizmos" = {}
+"omni.kit.viewport.menubar.camera" = {}
+"omni.kit.viewport.menubar.display" = {}
+"omni.kit.viewport.menubar.lighting" = {}
+"omni.kit.viewport.menubar.render" = {}
+"omni.kit.viewport.menubar.settings" = {}
+"omni.kit.viewport.scene_camera_model" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.window.content_browser" = {}
+"omni.kit.window.property" = {}
+"omni.kit.window.stage" = {}
+"omni.kit.window.status_bar" = {}
+"omni.kit.window.toolbar" = {}
+"omni.physx.bundle" = {}
+"omni.physx.stageupdate" = {}
+"omni.physx.tensors" = {}
+"omni.uiaudio" = {}
+"omni.warp.core" = {}
+
+[settings.app]
+name = "Bottle-Cap Stage1 GUI"
+version = "0.1.0"
+settings.persistent = false
+window.title = "Bottle-Cap Stage1 GUI"
+vulkan = true
+
+[settings.app.exts.folders]
+'++' = [
+    "/data/projects/dexterous-hand/.venv_isaacsim45/lib/python3.10/site-packages/isaacsim/exts",
+    "/data/projects/dexterous-hand/.venv_isaacsim45/lib/python3.10/site-packages/isaacsim/extscache",
+    "/data/projects/dexterous-hand/.venv_isaacsim45/lib/python3.10/site-packages/isaacsim/extsPhysics",
+    "/data/projects/dexterous-hand/.venv_isaacsim45/lib/python3.10/site-packages/isaacsim/apps",
+]
+
+[settings.exts."omni.kit.registry.nucleus"]
+registries = [
+    { name = "kit/default", url = "https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/106/shared" },
+    { name = "kit/sdk", url = "https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}" },
+    { name = "kit/community", url = "https://dw290v42wisod.cloudfront.net/exts/kit/community" },
+]
+
+[settings]
+app.fastShutdown = true
+app.printConfig = false
+app.renderer.resolution.width = 1280
+app.renderer.resolution.height = 720
+exts."omni.kit.material.library".ui_show_list = [
+    "OmniPBR",
+    "OmniGlass",
+    "OmniSurface",
+    "USD Preview Surface",
+]
+exts."omni.kit.renderer.core".present.enabled = false
+exts."omni.kit.test".includeTests = []
+foundation.verifyOsVersion.enabled = false
+physics.autoPopupSimulationOutputWindow = false
+app.runLoops.main.rateLimitEnabled = true
+app.runLoops.main.rateLimitFrequency = 60
+app.runLoops.present.rateLimitEnabled = true
+app.runLoops.present.rateLimitFrequency = 60
+app.runLoops.rendering_0.rateLimitEnabled = true
+app.runLoops.rendering_0.rateLimitFrequency = 60
+app.runLoopsGlobal.syncToPresent = false
+renderer.asyncInit = false
+renderer.active = "pxr"
+renderer.enabled = "pxr"
+renderer.gpuEnumeration.glInterop.enabled = true
+renderer.multiGpu.enabled = false
+renderer.startupMessageDisplayed = true
+persistent.renderer.startupMessageDisplayed = true

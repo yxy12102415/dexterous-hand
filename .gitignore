@@ -1,0 +1,16 @@
+.venv*/
+.downloads/
+.pip-cache/
+codex_log_backup/
+
+__pycache__/
+*.py[cod]
+*.so
+
+bottle_cap_sim/out/
+
+# External reference clone; keep the upstream repo separate.
+hil-serl/
+
+.DS_Store
+Thumbs.db
